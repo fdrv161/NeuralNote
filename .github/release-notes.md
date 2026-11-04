@@ -21,17 +21,4 @@ Other keys in the main window: Space plays or pauses, Shift+Space goes back to t
 
 Windows x64, VST3 only. GPU transcription uses Vulkan, and the compute device can be changed in the Settings menu. Tested with NVDA 2026.2 in REAPER 7.79.
 
----
-
-## По-русски
-
-Неофициальная сборка NeuralNote, доработанная для незрячих пользователей с NVDA. Автор оригинала её не поддерживает: о проблемах с доступностью пишите в этот форк.
-
-- Все элементы подписаны и доступны по Tab. Выбор инструментов и моделей работает стрелками, пробелом и Escape.
-- Озвучиваются ход распознавания, пауза и продолжение, окончание и скачивание модели.
-- Ctrl+стрелки влево и вправо перематывают на 1 секунду, с Shift на 5 секунд.
-- Ползунки читаются с единицами. Page Up и Page Down двигают на 10 шагов, Home ставит максимум, End минимум.
-
-Установка: распакуйте zip, скопируйте папку `NeuralNote.vst3` в `C:\Program Files\Common Files\VST3`, пересканируйте плагины в DAW. Модель скачивается в самом плагине кнопкой Model.
-
 License: Apache 2.0, same as the original.
