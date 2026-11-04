@@ -19,6 +19,6 @@ Other keys in the main window: Space plays or pauses, Shift+Space goes back to t
 3. Rescan plugins in your DAW.
 4. Open the plugin, press the Model button and download a model (Medium is recommended). Models are not included in the zip.
 
-Windows x64, VST3 only. GPU transcription uses Vulkan, and the compute device can be changed in the Settings menu. Tested with NVDA 2026.2 in REAPER 7.79.
+Windows x64, VST3 only. GPU transcription uses Vulkan, and the compute device can be changed in the Settings menu. Tested with NVDA 2026.3 in REAPER 7.83.
 
 License: Apache 2.0, same as the original.
