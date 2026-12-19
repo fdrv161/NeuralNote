@@ -49,7 +49,9 @@ UpdateCheck::UpdateCheck()
     mSeeUpdateButton.setColour(NnFlatButton::backgroundColourId, nn::colours::accentFillButton());
     mSeeUpdateButton.setColour(NnFlatButton::outlineColourId, nn::colours::accent);
     mSeeUpdateButton.setColour(NnFlatButton::textColourId, nn::colours::accentText);
-    mSeeUpdateButton.onClick = [this] { mLatestReleaseUrl.launchInDefaultBrowser(); };
+    // Kept a Tab stop for screen readers. Upstream disables keyboard focus here; the link now
+    // opens the website, and the button keeps our accessible name.
+    mSeeUpdateButton.onClick = [this] { mWebsiteUrl.launchInDefaultBrowser(); };
     addChildComponent(mSeeUpdateButton);
 
     // The same cross the status bar cancels a transcription with, for the same reason: the ten
